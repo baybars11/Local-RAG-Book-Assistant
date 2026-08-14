@@ -1,0 +1,16 @@
+# Veritabanı dosyaları
+*.db
+books_rag.db
+
+# Büyük veri setleri (İsteğe bağlı olarak subset_books.csv'yi yükleyebilirsin ama ana veriyi yükleme)
+TurkishBookDataSet.csv
+
+# Python önbellek ve sanal ortam dosyaları
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# VS Code ayarları
+.vscode/
